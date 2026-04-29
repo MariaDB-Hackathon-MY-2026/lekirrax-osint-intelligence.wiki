@@ -8,7 +8,7 @@ LekirraX follows a standard web application architecture: a React frontend commu
 flowchart LR
   U[User / Analyst] -->|Browser| FE[Frontend: React + Vite]
   FE -->|HTTP (JWT)| API[Backend API: Node.js + Express]
-  FE <-->|WebSocket| WS[/Threat Map WS: /ws/threat-map/]
+  FE <-->|WebSocket| WS["Threat Map WS: /ws/threat-map"]
 
   API --> DB[(MariaDB)]
   API --> OSINT[OSINT Modules\n(Alias Finder, Email Validator,\nPhishing Detect, Phone Investigator,\nLeak Check, Google Dorking, Asset Radar...)]
@@ -31,4 +31,3 @@ flowchart LR
 ### Storage Model (High Level)
 - Web-check scan snapshot is stored as JSON in the `scans` table.
 - OSINT results and OSINT activity logs support traceability and later review.
-
