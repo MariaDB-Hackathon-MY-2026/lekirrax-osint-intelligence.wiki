@@ -2,7 +2,7 @@
 
 LekirraX follows a standard web application architecture: a React frontend communicates with a Node.js/Express backend API. The backend orchestrates scanning and OSINT modules, persists results in MariaDB, and provides real-time updates for the threat map via WebSockets.
 
-### High-Level Diagram
+### Architecture Diagram
 
 ```mermaid
 graph LR
