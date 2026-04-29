@@ -42,15 +42,14 @@ Create one GitHub Issue per task below (or convert them into Epics + sub-issues)
 - Add automated tests to prevent regressions (backend + frontend).
 - Improve documentation (README + Wiki + OpenAPI spec).
 
-### Responsibilities (Fill With Team Names)
-If you are working in a team, assign one owner per area:
+### Responsibilities
 - **Frontend/UI:** OSINT pages, Pretty views, History UI, threat map visualization
 - **Backend/API:** routes, auth, module orchestration, timeouts, caching
 - **Database:** schema/migrations, persistence, indexes, history integrity
 - **QA/Testing:** test cases, regression coverage, verification procedures
 - **Documentation:** README/Wiki/OpenAPI updates, screenshots, diagrams
 
-### Project Timeline (Example)
+### Project Timeline
 Adjust dates/weeks to match your course schedule:
 - **Week 1:** Project initialization, repository structure, environment setup
 - **Week 2:** Authentication baseline (login flow, protected routes, JWT integration)
