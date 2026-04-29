@@ -1,4 +1,4 @@
-**## LekirraX Wiki**
+## LekirraX Wiki
 
 **- [Home](Home)**
 
