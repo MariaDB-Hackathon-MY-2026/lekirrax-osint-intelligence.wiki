@@ -1,4 +1,4 @@
-## LekirraX Wiki
+## LEKIRRAX: An AI-Driven OSINT-Based Cyber Threat Intelligence and Analytics Sentinel System Wiki
 
 LekirraX is an Advanced OSINT & Cyber Threat Intelligence platform that combines domain reconnaissance, modular OSINT workflows, a live cyber-threat map, and history/audit features in one system.
 
