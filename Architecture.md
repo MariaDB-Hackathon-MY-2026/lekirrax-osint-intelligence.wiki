@@ -5,20 +5,17 @@ LekirraX follows a standard web application architecture: a React frontend commu
 ### High-Level Diagram
 
 ```mermaid
-flowchart LR
-  U[User / Analyst] -->|Browser| FE[Frontend: React + Vite]
-  FE -->|HTTP (JWT)| API[Backend API: Node.js + Express]
-  FE <-->|WebSocket| WS["Threat Map WS: /ws/threat-map"]
-
+graph LR
+  U[User] --> FE[Frontend React Vite]
+  FE --> API[Backend API Node Express]
+  FE <--> WS[Threat Map WebSocket]
   API --> DB[(MariaDB)]
-  API --> OSINT[OSINT Modules\n(Alias Finder, Email Validator,\nPhishing Detect, Phone Investigator,\nLeak Check, Google Dorking, Asset Radar...)]
-  API --> SCAN[Recon/Scanner Modules\n(DNS/SSL/Headers/Ports/etc.)]
-  API --> AI[AI Services (Optional)\nOpenAI / Exa / Firecrawl]
-
-  OSINT --> EXT[External Services (Optional)\nWhois / Censys / Shodan /\nSecurityTrails / IPInfo]
+  API --> OSINT[OSINT Modules]
+  API --> SCAN[Scanner Modules]
+  API --> AI[AI Services Optional]
+  OSINT --> EXT[External Services Optional]
   SCAN --> NET[Internet Targets]
   AI --> EXT
-
   API --> LOGS[Winston Logs]
 ```
 
