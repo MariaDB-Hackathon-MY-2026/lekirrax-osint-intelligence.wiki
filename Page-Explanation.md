@@ -1,10 +1,6 @@
-Here's a clean, GitHub Wiki-ready version of your documentation. You can copy and paste this directly into your wiki (Markdown format).
+# Page Explanation
 
----
-
-# 4. Page Explanation
-
-## 4.1 Login / Access Page (LekirraX Access)
+## Login / Access Page (LekirraX Access)
 
 <div align="center">
   <img width="800" alt="Login Page" src="https://github.com/user-attachments/assets/3994594b-2d61-481f-bf3d-083246d79ca7" />
@@ -42,7 +38,7 @@ The **Login / Access Page** is the gateway to the LekirraX Security Center. Its 
 
 ---
 
-## 4.2 Dashboard / Cyber Intelligence Center Page
+## Dashboard / Cyber Intelligence Center Page
 
 <div align="center">
   <img width="800" alt="Picture2" src="https://github.com/user-attachments/assets/3c8132ad-4c77-4dfd-8066-ada4839dd30e" />
@@ -98,7 +94,7 @@ The dashboard separates:
 
 ---
 
-## 4.3 Scanning / Recon In-Progress Page
+## Scanning / Recon In-Progress Page
 
 <div align="center">
   <img width="800" alt="Picture3" src="https://github.com/user-attachments/assets/65de14f5-1f86-4bce-85ea-84fc84aef1f6" />
@@ -133,7 +129,7 @@ The **Scanning / Recon In-Progress Page** is displayed while LekirraX runs a Web
 
 ---
 
-## 4.4 History Page (Web Check + OSINT)
+## History Page (Web Check + OSINT)
 
 <div align="center">
   <img width="800" alt="Picture4" src="https://github.com/user-attachments/assets/90927f95-f5e3-48e5-a53d-13fefcffed59" />
@@ -197,13 +193,12 @@ Turns LekirraX from a "one-time scanner" into a full investigation platform:
 
 ---
 
-## 4.5 Scan Input Page (Target Entry)
+## Scan Input Page (Target Entry)
 
 <div align="center">
   <img width="800" alt="Picture6" src="https://github.com/user-attachments/assets/7ca3f7a4-d216-49a4-a907-64f578bc130f" />
 </div>
 <br />
-
 
 The **Scan Input Page** is the starting point for investigations, allowing operators to enter a target and choose the analysis path.
 
@@ -234,7 +229,7 @@ The **Scan Input Page** is the starting point for investigations, allowing opera
 
 ---
 
-## 4.6 OSINT Intelligence Gathering Page
+## OSINT Intelligence Gathering Page
 
 <div align="center">
   <img width="800" alt="Picture7" src="https://github.com/user-attachments/assets/54b1d312-a9e6-4619-8b2d-31a76b488aca" />
@@ -277,7 +272,7 @@ List of OSINT tools:
 
 ---
 
-### 4.6.1 Phishing Detection (OSINT Toolkit)
+### Phishing Detection (OSINT Toolkit)
 
 <div align="center">
   <img width="800" alt="Picture8" src="https://github.com/user-attachments/assets/e766f39f-43c9-49ea-9da4-df3f4e090fb4" />
@@ -311,7 +306,7 @@ Phishing Detection is a lightweight OSINT triage feature to quickly assess wheth
 
 ---
 
-### 4.6.2 Email Validation (OSINT Toolkit)
+### Email Validation (OSINT Toolkit)
 
 <div align="center">
   <img width="800" alt="Picture9" src="https://github.com/user-attachments/assets/1d12bc0a-23ce-4f7a-93cc-083d46841a97" />
@@ -344,7 +339,7 @@ Helps analysts quickly assess email address validity and domain email configurat
 
 ---
 
-### 4.6.3 Phone Investigation (OSINT Toolkit)
+### Phone Investigation (OSINT Toolkit)
 
 <div align="center">
   <img width="800" alt="Picture10" src="https://github.com/user-attachments/assets/e0bdb53a-3d04-4d9b-a0cf-8cecf640f214" />
@@ -377,7 +372,7 @@ May be unavailable: carrier/timezone data due to metadata gaps, ported numbers, 
 
 ---
 
-### 4.6.4 Username Checker (Alias Finder)
+### Username Checker (Alias Finder)
 
 <div align="center">
   <img width="800" alt="Picture11" src="https://github.com/user-attachments/assets/abafe2bb-0359-44b0-ad34-8ea44763359c" />
@@ -419,7 +414,7 @@ Quickly checks if a username exists across multiple popular platforms.
 
 ---
 
-### 4.6.5 Credential Leak (Leak Check)
+### Credential Leak (Leak Check)
 
 <div align="center">
   <img width="800" alt="Picture12" src="https://github.com/user-attachments/assets/09538264-c5e9-4738-bf4d-08adb4d4cced" />
@@ -449,7 +444,7 @@ Identifies early indicators that an identity may be associated with previously e
 
 ---
 
-### 4.6.6 Google Dorking (OSINT Toolkit)
+### Google Dorking (OSINT Toolkit)
 
 <div align="center">
   <img width="800" alt="Picture13" src="https://github.com/user-attachments/assets/49c8fbb0-1916-41da-97c0-346f8f6d4613" />
@@ -485,7 +480,7 @@ Uncovers publicly exposed information by generating advanced Google search queri
 
 ---
 
-## 4.7 Scan Results Page (Web Check + OSINT + AI Report)
+## Scan Results Page (Web Check + OSINT + AI Report)
 
 <div align="center">
   <img width="800" alt="Picture14" src="https://github.com/user-attachments/assets/ba301d7b-7016-4b22-b8c4-d2e9da8e74af" />
