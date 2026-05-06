@@ -2,7 +2,7 @@
 
 This project was developed iteratively to deliver a working end-to-end platform early, then expand module coverage, improve reliability, and harden security.
 
-### Work Breakdown (Recommended GitHub Issues)
+### Work Breakdown
 Create one GitHub Issue per task below (or convert them into Epics + sub-issues):
 - Project setup and repository hygiene (scripts, lint/test, env templates)
 - Authentication hardening (JWT secret rules, login limits, secure cookies)
