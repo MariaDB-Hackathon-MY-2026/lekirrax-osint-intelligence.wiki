@@ -23,7 +23,7 @@ This page lists references and documentation useful for maintaining, extending, 
 - OSINT Framework (tool index): https://osintframework.com/
 - Google advanced operators (search help): https://support.google.com/websearch/answer/2466433
 
-### Tutorials / Research (Optional)
+### Tutorials / Research
 - Web application threat modeling (overview): https://owasp.org/www-community/Threat_Modeling
 - Security headers reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
 
