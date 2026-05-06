@@ -9,11 +9,13 @@ This Wiki provides deeper documentation than the repository README and is intend
 - [Page Explanation](Page-Explanation)
 - [Architecture](Architecture)
 - [Technology Stack](Technology-Stack)
+- [MariaDB Database](MariaDB-Database)
 - [Development Plan](Development-Plan)
 - [Project Management](Project-Management)
 - [Key Design Decisions](Key-Design-Decisions)
 - [API Specifications](API-Specifications)
 - [Resources](Resources)
+- [Issue Breakdown](Issue-Breakdown)
 
 ## Quick Notes
 - The backend is a Node.js + Express API with JWT protection and MariaDB persistence.
