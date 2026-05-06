@@ -4,6 +4,7 @@
 - **[Page Explanation](Page-Explanation)**
 - **[Architecture](Architecture)**
 - **[Technology Stack](Technology-Stack)**
+- **[MariaDB Database](MariaDB-Database)**
 - **[Development Plan](Development-Plan)**
 - **[Project Management](Project-Management)**
 - **[Key Design Decisions](Key-Design-Decisions)**
