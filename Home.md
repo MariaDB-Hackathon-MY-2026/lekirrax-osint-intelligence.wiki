@@ -6,6 +6,7 @@ This Wiki provides deeper documentation than the repository README and is intend
 
 ## Contents
 - [Project Overview](Project-Overview)
+- [Page Explanation](Page-Explanation)
 - [Architecture](Architecture)
 - [Technology Stack](Technology-Stack)
 - [Development Plan](Development-Plan)
