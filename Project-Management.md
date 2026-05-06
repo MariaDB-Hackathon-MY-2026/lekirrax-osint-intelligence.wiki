@@ -68,7 +68,7 @@ Create GitHub Issues using the following titles and scope:
 - OpenAPI spec alignment
 - Wiki pages, diagrams, and references
 
-### Responsibilities (Fill In)
+### Responsibilities
 This is a **solo project**, so all responsibilities are owned by the same developer.
 
 | Area | Responsibilities | Owner |
@@ -79,8 +79,7 @@ This is a **solo project**, so all responsibilities are owned by the same develo
 | QA/Testing | test cases, regression tests, verification procedures | Project Owner |
 | Documentation | README/Wiki/OpenAPI, diagrams, screenshots | Project Owner |
 
-### Timeline (Example)
-Adjust to your timeline (weeks/dates).
+### Timeline 
 
 | Milestone | Scope | Target |
 | --- | --- | --- |
