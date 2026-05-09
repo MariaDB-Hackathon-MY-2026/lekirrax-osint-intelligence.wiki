@@ -11,8 +11,8 @@ The **Login / Access Page** is the gateway to the LekirraX Security Center. Its 
 
 ### What the User Sees
 - A minimal login interface featuring:
-  - **Operator ID** (username) input field
-  - **Access Code** (password) input field
+  - **Operator ID** (username) input field - admin
+  - **Access Code** (password) input field - admin
   - **LOGIN button** – changes to "AUTHENTICATING..." during submission
   - An inline error area that displays clear messages if authentication fails
 
