@@ -41,10 +41,12 @@ The **Login / Access Page** is the gateway to the LekirraX Security Center. Its 
 ## Dashboard / Cyber Intelligence Center Page
 
 <div align="center">
-  <img width="800" alt="Picture2" src="https://github.com/user-attachments/assets/3c8132ad-4c77-4dfd-8066-ada4839dd30e" />
+  <img width="800" alt="Picture2" src="https://github.com/user-attachments/assets/cc5c6300-9c44-48db-a616-085a8b6d5982" />
+</div>
+<div align="center">
+  <img width="800" alt="Picture2" src="https://github.com/user-attachments/assets/c0c08e2d-39da-459f-9d3a-cafe1e2285f6" />
 </div>
 <br />
-
 
 The **Dashboard / Cyber Intelligence Center Page** serves as the main operations hub, offering operators a quick "at-a-glance" view of security intelligence features.
 
@@ -97,10 +99,9 @@ The dashboard separates:
 ## Scanning / Recon In-Progress Page
 
 <div align="center">
-  <img width="800" alt="Picture3" src="https://github.com/user-attachments/assets/65de14f5-1f86-4bce-85ea-84fc84aef1f6" />
+  <img width="800" alt="Picture3" src="https://github.com/user-attachments/assets/5fe4d989-c674-4ad1-899c-4c9fb4b24fb6" />
 </div>
 <br />
-
 
 The **Scanning / Recon In-Progress Page** is displayed while LekirraX runs a Web-Check reconnaissance scan on a target domain.
 
@@ -196,7 +197,7 @@ Turns LekirraX from a "one-time scanner" into a full investigation platform:
 ## Scan Input Page (Target Entry)
 
 <div align="center">
-  <img width="800" alt="Picture6" src="https://github.com/user-attachments/assets/7ca3f7a4-d216-49a4-a907-64f578bc130f" />
+  <img width="800" alt="Picture6" src="https://github.com/user-attachments/assets/231c4756-4c60-409e-a714-7041bb6b7077" />
 </div>
 <br />
 
@@ -342,7 +343,7 @@ Helps analysts quickly assess email address validity and domain email configurat
 ### Phone Investigation (OSINT Toolkit)
 
 <div align="center">
-  <img width="800" alt="Picture10" src="https://github.com/user-attachments/assets/e0bdb53a-3d04-4d9b-a0cf-8cecf640f214" />
+  <img width="800" alt="Picture10" src="https://github.com/user-attachments/assets/8b3c02cd-8222-4a76-a915-07fede7bb0b8" />
 </div>
 <br />
 
@@ -483,23 +484,19 @@ Uncovers publicly exposed information by generating advanced Google search queri
 ## Scan Results Page (Web Check + OSINT + AI Report)
 
 <div align="center">
-  <img width="800" alt="Picture14" src="https://github.com/user-attachments/assets/ba301d7b-7016-4b22-b8c4-d2e9da8e74af" />
+  <img width="800" alt="Picture14" src="https://github.com/user-attachments/assets/a1a4e7f4-d131-49c4-91cd-b79d7db55ad7" />
 </div>
 
 <div align="center">
-  <img width="800" alt="Picture15" src="https://github.com/user-attachments/assets/d1f51ae4-f1a3-4212-b228-899847a6eb68" />
+  <img width="800" alt="Picture15" src="https://github.com/user-attachments/assets/c6bc0148-48f4-4b68-899e-03d91e807f14" />
 </div>
 
 <div align="center">
-  <img width="800" alt="Picture16" src="https://github.com/user-attachments/assets/06ae8d9a-42db-4d40-a1b3-89cf9b25e028" />
+  <img width="800" alt="Picture16" src="https://github.com/user-attachments/assets/d1b4c5b5-d2e4-459a-8fd5-72932641c09c" />
 </div>
 
 <div align="center">
-  <img width="800" alt="Picture17" src="https://github.com/user-attachments/assets/0c503058-ec03-48ec-9a6c-1d7dc7111099" />
-</div>
-
-<div align="center">
-  <img width="800" alt="Picture18" src="https://github.com/user-attachments/assets/2ca4bac4-96e8-48a5-86b7-fb6f2a124f06" />
+  <img width="800" alt="Picture17" src="https://github.com/user-attachments/assets/a97f33a5-81ea-417d-b078-c48ecc1c210c" />
 </div>
 <br />
 
